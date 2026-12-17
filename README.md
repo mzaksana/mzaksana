@@ -1,6 +1,6 @@
 ### Hi there 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mzaksana/mzaksana/main/profile-iso/iso-contrib-dark-45bdb595.svg" />
-  <img width="100%" alt="mzaksana's contributions over the last year, as an isometric illustration" src="https://raw.githubusercontent.com/mzaksana/mzaksana/main/profile-iso/iso-contrib-light-42487a2e.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mzaksana/mzaksana/main/profile-iso/iso-contrib-dark-60309556.svg" />
+  <img width="100%" alt="mzaksana's contributions over the last year, as an isometric illustration" src="https://raw.githubusercontent.com/mzaksana/mzaksana/main/profile-iso/iso-contrib-light-8e630c97.svg" />
 </picture>
